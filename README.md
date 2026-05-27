@@ -1,92 +1,82 @@
 # 🧪 QA Portfolio — Sauce Demo
 
-Proyecto de pruebas manuales sobre la aplicación web [Sauce Demo](https://www.saucedemo.com), una tienda de e-commerce diseñada específicamente para practicar testing de software.
+Manual testing project on [Sauce Demo](https://www.saucedemo.com), an e-commerce web application designed for software testing practice.
 
 ---
 
-## 👤 Autor
-
+## 👤 Author
 **Jose Jimenez**  
-QA Engineer en formación  
-📅 Mayo 2026
+QA Engineer  
+📅 May 2026
 
 ---
 
-## 🎯 Objetivo del proyecto
-
-Validar las funcionalidades principales de Sauce Demo aplicando técnicas de QA manual: diseño de casos de prueba, ejecución, reporte de bugs y documentación de evidencias.
+## 🎯 Project Goal
+Validate the main functionalities of Sauce Demo applying manual QA techniques: test case design, execution, bug reporting and evidence documentation.
 
 ---
 
-## 🗂️ Estructura del repositorio
+## 🗂️ Repository Structure
 
-```
 qa-saucedemo/
 ├── README.md
 ├── test-plan/
-│   └── plan-de-pruebas.md        ← alcance, entorno y criterios
+│   └── plan-de-pruebas.md        ← scope, environment and criteria
 ├── test-cases/
-│   ├── TC-login.md               ← 6 casos de prueba
-│   └── TC-carrito-checkout.md    ← 8 casos de prueba
+│   ├── TC-login.md               ← 6 test cases
+│   └── TC-carrito-checkout.md    ← 8 test cases
 ├── bug-reports/
-│   └── bug-reports.md            ← bugs encontrados con evidencia
+│   └── bug-reports.md            ← bugs found with evidence
 └── evidence/
-    └── (screenshots por caso)
-```
+└── (screenshots per case)
 
 ---
 
-## 📋 Módulos probados
-
-| Módulo | Casos de prueba | Resultado |
+## 📋 Modules Tested
+| Module | Test Cases | Result |
 |---|---|---|
 | Login | 6 | ✅ |
-| Carrito | 4 | ✅ |
+| Cart | 4 | ✅ |
 | Checkout | 4 | ✅ |
 | **Total** | **14** | |
 
 ---
 
-## 🐛 Bugs encontrados
-
-| ID | Título | Severidad | Estado |
+## 🐛 Bugs Found
+| ID | Title | Severity | Status |
 |---|---|---|---|
-| BUG-001 | Imágenes incorrectas en catálogo con `problem_user` | Media | 🔴 Abierto |
-| BUG-002 | Botón Add to Cart no agrega productos con `problem_user` | Alta | 🔴 Abierto |
+| BUG-001 | Wrong images in catalog with `problem_user` | Medium | 🔴 Open |
+| BUG-002 | Add to Cart button doesn't work with `problem_user` | High | 🔴 Open |
 
 ---
 
-## 🛠️ Herramientas utilizadas
-
-- **Navegador:** Google Chrome
-- **Documentación:** Markdown / VS Code
-- **Control de versiones:** Git / GitHub
-- **Capturas:** Windows Snipping Tool
-
----
-
-## 📚 Tipos de prueba aplicados
-
-- ✅ Pruebas funcionales manuales
-- ✅ Pruebas de camino feliz (Happy Path)
-- ✅ Pruebas negativas (campos vacíos, credenciales inválidas)
-- ✅ Pruebas de casos borde (Edge Cases)
-- ✅ Pruebas exploratorias
+## 🛠️ Tools
+- **Browser:** Google Chrome
+- **Documentation:** Markdown / VS Code
+- **Version Control:** Git / GitHub
+- **Screenshots:** Windows Snipping Tool
 
 ---
 
-## 🚀 Cómo revisar este proyecto
-
-1. Empieza por [`test-plan/plan-de-pruebas.md`](./test-plan/plan-de-pruebas.md) para entender el alcance
-2. Revisa los casos de prueba en la carpeta [`test-cases/`](./test-cases/)
-3. Consulta los bugs documentados en [`bug-reports/bug-reports.md`](./bug-reports/bug-reports.md)
-4. Las evidencias visuales están en la carpeta [`evidence/`](./evidence/)
+## 📚 Testing Types Applied
+- ✅ Manual functional testing
+- ✅ Happy Path testing
+- ✅ Negative testing (empty fields, invalid credentials)
+- ✅ Edge case testing
+- ✅ Exploratory testing
 
 ---
 
-## 📈 Con este proyecto aprendi 
+## 🚀 How to Review This Project
+1. Start with [`test-plan/plan-de-pruebas.md`](./test-plan/plan-de-pruebas.md) to understand the scope
+2. Review the test cases in the [`test-cases/`](./test-cases/) folder
+3. Check the documented bugs in [`bug-reports/bug-reports.md`](./bug-reports/bug-reports.md)
+4. Visual evidence is in the [`evidence/`](./evidence/) folder
 
-- Diseño de planes de prueba y casos de prueba con formato profesional
-- Identificación y documentación de bugs con pasos reproducibles
-- Diferencia entre severidad y prioridad en el reporte de defectos
-- Organización de un proyecto QA en GitHub como portafolio
+---
+
+## 📈 What I Learned
+- Test plan and test case design with professional format
+- Bug identification and documentation with reproducible steps
+- Difference between severity and priority in defect reporting
+- Organizing a QA project on GitHub as a portfolio
